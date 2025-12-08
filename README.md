@@ -72,22 +72,6 @@ Simple tools, built from real support needs.
 
 ---
 
-## Projects on This GitHub
-
-- **Python-Projects** — beginner Python practice from Codecademy
-- **python-log-analyzer** — simple log scanning tool with CLI inputs
-
-Future planned repos:
-
-- **okta-automation-examples**
-- **intune-remediation-scripts**
-- **identity-lifecycle-patterns**
-- **jira-assets-templates**
-
-All examples will be generic and safe to publish.
-
----
-
 ## My Style
 
 - Fix something once, document it clearly, automate if possible
