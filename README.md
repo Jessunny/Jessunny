@@ -8,9 +8,6 @@ I’m an IT Engineer with a support background who focuses on identity, automati
 
 ![Okta Professional Certified](https://img.shields.io/badge/Okta-Professional%20Certified-blue)
 ![Jira Administrator Certified](https://img.shields.io/badge/Jira-Administrator%20Certified-lightgrey)
-![Azure Entra ID](https://img.shields.io/badge/Azure-Entra%20ID-blueviolet)
-![Python](https://img.shields.io/badge/Python-Learning-green)
-![Intune](https://img.shields.io/badge/Microsoft-Intune%20Management-orange)
 
 ---
 
@@ -109,15 +106,6 @@ I’m not trying to be a developer. I’m trying to make IT operations easier, s
 - PowerShell Microsoft Graph patterns
 - Attribute schema design for IAM flows
 - Diagrams and documentation that are actually useful
-
----
-
-## Contact
-
-If you work with identity, MDM, automation, or want to collaborate on practical IT engineering projects:
-
-LinkedIn link on profile.  
-GitHub Issues open for feedback or suggestions.
 
 ---
 
