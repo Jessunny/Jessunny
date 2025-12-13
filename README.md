@@ -1,46 +1,23 @@
-I’m an IT Engineer with a support background who focuses on identity, automation, and endpoint management. I like fixing real problems in user lifecycle, device provisioning, and access control, and turning messy processes into clean, tracked, and automated workflows.
+# About
 
+I’m an IT Systems Engineer with a support background, focused on identity, automation, and endpoint management. I build workflows and tooling that make onboarding/offboarding, access changes, and device provisioning consistent, auditable, and easier to support at scale.
 
-## About Me
+## Focus areas
 
-I started in support, learning by fixing daily issues and documenting every step. That evolved into building processes that prevent issues from happening in the first place. I enjoy mapping systems, understanding where data flows break, and writing simple automation that makes work easier for everyone.
+- **Identity and access automation:** Okta lifecycle processes, access request workflows, group-based entitlements, and provisioning consistency (SSO/SCIM where applicable)
+- **Service management and asset lifecycle:** Jira Service Management and Assets for request routing, approvals, automation, and lifecycle tracking
+- **Endpoint management:** Kandji and Intune for standardized provisioning, configuration management, and compliance baselines
+- **Operational tooling:** small scripts and utilities that reduce manual effort and improve visibility
 
-I’m currently learning Python to build small tools for log parsing, text processing, data cleanup, and identity automation tasks.
+## What I build here
 
+This GitHub is where I keep practical tooling and examples used for IT operations work, including:
+- Log parsing and troubleshooting helpers
+- CSV/data cleanup and normalization
+- Reporting and lightweight audit support
+- Bulk actions that support identity and access workflows
 
-## Why Python
+## Approach
 
-I’m not trying to build big applications. I’m learning Python to write small, useful scripts that make support work cleaner:
-
-- Scan logs and summarize issues
-- Convert or clean CSV files
-- Quick CLI tools for reporting or bulk actions
-- Automate repetitive tasks that would otherwise become tickets
-
-Simple tools, built from real support needs.
-
-
-## My Style
-
-- Fix something once, document it clearly, automate if possible
-- Write rollback steps before making changes
-- Keep support teams in mind — clarity over complexity
-- Track impact (fewer tickets, faster onboarding, cleaner audits)
-
-I’m not trying to be a developer. I’m trying to make IT operations easier, safer, and repeatable.
-
-
-## Current Learning Goals
-
-- Organizing Python code into modules
-- Smaller and more deliberate git commits
-- PowerShell Microsoft Graph patterns
-- Attribute schema design for IAM flows
-- Diagrams and documentation that are actually useful
-
-
-## Security Note
-
-All scripts, configs, and examples are generic and sanitized. No tenant info, HR data, or internal identifiers will be included.
-
+I prioritize maintainable automation: clear documentation, safe defaults, and predictable outcomes. When I ship a workflow or script, I aim for something a support team can understand, operate, and troubleshoot without guessing.
 
