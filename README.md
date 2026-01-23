@@ -1,23 +1,30 @@
-# About
+Hey — I’m an IT Systems Engineer.
 
-I’m an IT Systems Engineer with a support background, focused on identity, automation, and endpoint management. I build workflows and tooling that make onboarding/offboarding, access changes, and device provisioning consistent, auditable, and easier to support at scale.
+I came up through support, so I’m always thinking about “how do we make this easier to run tomorrow?” Most of what I do is identity, automation, and endpoint management—especially anything that makes onboarding/offboarding, access changes, and device provisioning repeatable and auditable.
 
-## Focus areas
+What I work on
 
-- **Identity and access automation:** Okta lifecycle processes, access request workflows, group-based entitlements, and provisioning consistency (SSO/SCIM where applicable)
-- **Service management and asset lifecycle:** Jira Service Management and Assets for request routing, approvals, automation, and lifecycle tracking
-- **Endpoint management:** Kandji and Intune for standardized provisioning, configuration management, and compliance baselines
-- **Operational tooling:** small scripts and utilities that reduce manual effort and improve visibility
+Okta + IAM automation: lifecycle flows, access requests, group-based entitlements, provisioning (SSO/SCIM when it makes sense)
 
-## What I build here
+Jira Service Management + Assets: request routing, approvals, automation, and lifecycle tracking
 
-This GitHub is where I keep practical tooling and examples used for IT operations work, including:
-- Log parsing and troubleshooting helpers
-- CSV/data cleanup and normalization
-- Reporting and lightweight audit support
-- Bulk actions that support identity and access workflows
+Kandji + Intune: standardized builds, config management, compliance baselines
 
-## Approach
+Small ops tools: scripts that remove busywork and improve visibility
 
-I prioritize maintainable automation: clear documentation, safe defaults, and predictable outcomes. When I ship a workflow or script, I aim for something a support team can understand, operate, and troubleshoot without guessing.
+What’s in this repo
+
+Practical utilities and examples I use for IT ops work, like:
+
+log parsing + troubleshooting helpers
+
+CSV/data cleanup/normalization
+
+reporting and lightweight audit support
+
+bulk actions for identity/access workflows
+
+Philosophy
+
+If I ship automation, it should be easy to understand, safe to run, and simple to support. If someone else has to pick it up later, they shouldn’t have to decode it first.
 
