@@ -1,4 +1,4 @@
-## Hey — I’m an IT Systems Engineer.
+## IT Systems & Support Engineer.
 I came up through support, so I’m always thinking about “how do we make this easier to run tomorrow?” Most of what I do is identity, automation, and endpoint management—especially anything that makes onboarding/offboarding, access changes, and device provisioning repeatable and auditable.
 
 ## What I work on
