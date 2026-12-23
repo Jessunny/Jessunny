@@ -3,12 +3,6 @@ I came up through support, so I'm always thinking about "how do we make this eas
 
 These days I work inside FedRAMP and CMMC boundaries, where a lot of off-the-shelf tools aren't allowed, so I end up building what's missing. The full story (what I own, what I've built, and where I've worked) is on my portfolio site.
 
-## What's on my GitHub
-- **[IAM-workflows](https://github.com/Jessunny/IAM-workflows)**: plain diagrams of how identity, access, and device management actually flow across Entra ID, Okta, and MDM during onboarding and offboarding. Written for support and IT engineers, not architects.
-- **IT-Tools** (private): my working toolbox. Okta scripts and Workflows, Microsoft 365 / GCC and Google Workspace admin scripts, macOS and Windows endpoint checks, license and idle-seat reports, and the Atlassian Government Cloud build-out tooling: a manifest-driven Jira project builder, form and screen tooling, and a tenant config snapshot.
-- **Project write-ups** (in IT-Tools): how I'd rebuild the bigger things I've worked on, like a Slack ↔ Jira Service Management bridge for gov cloud, an Okta Q&A bot in Slack, and a Notion → Confluence migration kit. Each one covers the architecture, setup, config, and what I learned.
-- **Forks I use:** [Installomator](https://github.com/Jessunny/Installomator) and [App-Auto-Patch](https://github.com/Jessunny/App-Auto-Patch) for Mac app installs and patching.
-
 ## What I like to automate
 - **Joiners, movers, leavers.** Onboarding, role changes, and offboarding are where access goes wrong, so I want them driven by HR data and Okta groups, not someone remembering a checklist.
 - **Anything that waits on a human to notice.** Stale approvals, tickets nobody picked up, accounts that stopped signing in. Nudge first, escalate next, clean up last.
